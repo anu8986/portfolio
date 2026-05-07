@@ -54,7 +54,7 @@ const LoginForm = () => {
 
         {/* Signup */}
         <p className="text-center text-sm mt-4">
-          Don't have an account?{" "}
+          Don&apos;t have an account?{" "}
           <span className="text-indigo-500 cursor-pointer hover:underline">
             Sign Up
           </span>
