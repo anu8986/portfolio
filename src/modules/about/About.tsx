@@ -5,7 +5,16 @@ const About = () => {
   const aboutdetails: AboutInfo[] = [
     {
       name: 'Anu Mon',
-      info: `Full Stack Developer with 2 years of hands-on experience building scalable and responsive web applications using React.js, Node.js, and MongoDB. I enjoy creating maintainable systems, practical automation, and modern interfaces that stay easy to use.`,
+      info: `Full Stack Developer with 2 years of hands-on experience in modern web development.
+Skilled in building responsive and scalable applications using React.js, Next.js, Node.js, and MongoDB.
+Passionate about creating clean, user-friendly, and performance-focused interfaces.
+Experienced in frontend development, backend APIs, authentication, and database management.
+Strong understanding of JavaScript, TypeScript, REST APIs, and responsive design principles.
+Worked on real-world projects including dashboards, chat applications, and automation platforms.
+Focused on writing reusable, maintainable, and efficient code for long-term scalability.
+Interested in modern UI/UX design and smooth user experience across devices.
+Continuously learning new technologies and improving development workflows.
+Enjoy turning creative ideas into practical and impactful digital solutions.`,
     },
   ]
 

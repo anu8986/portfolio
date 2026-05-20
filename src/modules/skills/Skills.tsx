@@ -27,6 +27,7 @@ const Skills = () => {
         'RESTful API',
         'PHP',
         'Laravel',
+        'codeigniter 3',
         'Java',
         'Spring Boot',
       ],

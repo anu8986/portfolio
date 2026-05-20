@@ -23,13 +23,13 @@ const Home = () => {
             <div className="mt-8 flex flex-wrap gap-4">
               <a
                 href="#projects"
-                className="rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold text-white transition hover:bg-teal-500"
+                className="rounded-full bg-teal-600 px-6 py-3 text-sm font-semibold text-white shadow-lg shadow-teal-600/20 transition hover:bg-teal-500"
               >
                 View Projects
               </a>
               <a
                 href="#contact"
-                className="rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50"
+                className="rounded-full border border-slate-200 bg-white px-6 py-3 text-sm font-semibold text-slate-700 shadow-sm transition hover:bg-teal-50 hover:text-teal-800"
               >
                 Contact Me
               </a>
@@ -38,23 +38,27 @@ const Home = () => {
 
           <div className="portfolio-panel p-6 md:p-8">
             <div className="space-y-5">
-              <div className="portfolio-soft-card rounded-[24px] p-5">
-                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
-                  Frontend
-                </p>
-                <p className="mt-3 text-lg font-medium text-slate-900">
-                  React, Next.js, Tailwind CSS, Redux
-                </p>
-              </div>
+              <a href="#skills" className="block rounded-[24px] transition hover:-translate-y-0.5">
+                <div className="portfolio-soft-card rounded-[24px] p-5">
+                  <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
+                    Frontend
+                  </p>
+                  <p className="mt-3 text-lg font-medium text-slate-900">
+                    React, Next.js, Tailwind CSS, Redux...
+                  </p>
+                </div>
+              </a>
 
-              <div className="portfolio-soft-card rounded-[24px] p-5">
-                <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
-                  Backend
-                </p>
-                <p className="mt-3 text-lg font-medium text-slate-900">
-                  Node.js, Express.js, MongoDB, JWT
-                </p>
-              </div>
+              <a href="#skills" className="block rounded-[24px] transition hover:-translate-y-0.5">
+                <div className="portfolio-soft-card rounded-[24px] p-5">
+                  <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
+                    Backend
+                  </p>
+                  <p className="mt-3 text-lg font-medium text-slate-900">
+                    Node.js, Express.js, MongoDB, JWT...
+                  </p>
+                </div>
+              </a>
 
               <div className="portfolio-soft-card rounded-[24px] p-5">
                 <p className="text-sm font-semibold uppercase tracking-[0.2em] text-teal-700">
