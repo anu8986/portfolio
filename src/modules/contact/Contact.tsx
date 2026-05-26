@@ -24,7 +24,13 @@ const Contact = () => {
             <p className="text-sm font-medium uppercase tracking-[0.18em] text-teal-700">
               LinkedIn
             </p>
-            <p className="mt-3 break-all text-base text-slate-700">linkedin.com/in/anu-mon</p>
+            <a
+              href="https://www.linkedin.com/in/anu-mon/"
+              target="_blank"
+              className="mt-3 block break-all  cursor-pointer text-base text-slate-700 transition hover:text-teal-700"
+            >
+              linkedin.com/in/anu-mon
+            </a>
           </div>
         </div>
       </div>
